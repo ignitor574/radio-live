@@ -1,23 +1,44 @@
-import logo from './logo.svg';
+import React, { useState, useEffect } from 'react';
+import RadioPlayer from './RadioPlayer';
+import Analytics from './Analytics';
+import CookieBanner from './CookieBanner';
 import './App.css';
 
 function App() {
+  const [hasConsent, setHasConsent] = useState(false);
+
+  useEffect(() => {
+    // Sprawdź czy zgoda została już wcześniej zapisana
+    const consent = localStorage.getItem('radio-cookie-consent');
+    if (consent === 'true') {
+      setHasConsent(true);
+    }
+  }, []);
+
+  const handleAccept = () => {
+    localStorage.setItem('radio-cookie-consent', 'true');
+    setHasConsent(true);
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <div className="app">
+      <header className="header">
+        <div className="logo-container">
+          <div className="logo-icon"><span>RL</span></div>
+          <h1>Radio Live</h1>
+        </div>
       </header>
+
+      <main className="main-content">
+        <RadioPlayer />
+        <Analytics hasConsent={hasConsent} />
+      </main>
+
+      {!hasConsent && <CookieBanner onAccept={handleAccept} />}
+
+      <footer className="footer">
+        <p>&copy; 2026 Radio Live. Wszelkie prawa zastrzeżone.</p>
+      </footer>
     </div>
   );
 }
