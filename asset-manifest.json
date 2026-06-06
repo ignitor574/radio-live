@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/static/css/main.0aa55ccc.css",
-    "main.js": "/static/js/main.903e239b.js",
-    "static/js/453.6a668747.chunk.js": "/static/js/453.6a668747.chunk.js",
-    "index.html": "/index.html",
-    "main.0aa55ccc.css.map": "/static/css/main.0aa55ccc.css.map",
-    "main.903e239b.js.map": "/static/js/main.903e239b.js.map",
-    "453.6a668747.chunk.js.map": "/static/js/453.6a668747.chunk.js.map"
+    "main.css": "/radio-live/static/css/main.0aa55ccc.css",
+    "main.js": "/radio-live/static/js/main.cc7e94e1.js",
+    "static/js/453.6a668747.chunk.js": "/radio-live/static/js/453.6a668747.chunk.js",
+    "index.html": "/radio-live/index.html",
+    "main.0aa55ccc.css.map": "/radio-live/static/css/main.0aa55ccc.css.map",
+    "main.cc7e94e1.js.map": "/radio-live/static/js/main.cc7e94e1.js.map",
+    "453.6a668747.chunk.js.map": "/radio-live/static/js/453.6a668747.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0aa55ccc.css",
-    "static/js/main.903e239b.js"
+    "static/js/main.cc7e94e1.js"
   ]
 }
